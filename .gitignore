@@ -1,0 +1,40 @@
+# ===== PYTHON / DJANGO =====
+# Virtual environment
+env/
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.py~ 
+*.log
+
+# SQLite database
+db.sqlite3
+
+# Local environment files
+*.env
+.env
+
+# Django static & media (optional)
+staticfiles/
+media/
+
+# ===== NODE / REACT (VITE) =====
+node_modules/
+dist/
+.vscode/
+.idea/
+*.local
+*.log
+
+# ===== SYSTEM / OS FILES =====
+.DS_Store
+Thumbs.db
+
+# ===== MISC =====
+*.pot
+*.pyc
+*.swp
